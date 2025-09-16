@@ -28,7 +28,7 @@ A comprehensive backup and restore solution for Zen Browser on macOS. This scrip
 
 1. **Download the script**:
    ```bash
-   curl -O https://raw.githubusercontent.com/your-repo/zen-backup.sh
+   curl -O https://raw.githubusercontent.com/Sanjay15693/zen-browser-backup/refs/heads/main/zen_backup.sh
    # Or download manually and save as zen_backup.sh
    ```
 
